@@ -26,7 +26,7 @@ const getSocketUrl = (): string => {
       if (envUrl && !envUrl.includes('localhost') && !envUrl.includes('127.0.0.1')) {
         return envUrl;
       }
-      return 'https://synctube-vslw.onrender.com';
+      return 'https://shizuku-web-pr-2.onrender.com';
     }
 
     // In Vite dev, or when running directly on the backend domain (e.g. Render), connect same-origin
@@ -36,9 +36,9 @@ const getSocketUrl = (): string => {
     if (envUrl && !envUrl.includes('localhost') && !envUrl.includes('127.0.0.1')) {
       return envUrl;
     }
-    return 'https://synctube-vslw.onrender.com';
+    return 'https://shizuku-web-pr-2.onrender.com';
   }
-  return envUrl || 'https://synctube-vslw.onrender.com';
+  return envUrl || 'https://shizuku-web-pr-2.onrender.com';
 };
 
 

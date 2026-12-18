@@ -24,7 +24,7 @@ export const getApiUrl = (): string => {
       if (envUrl && !envUrl.includes('localhost') && !envUrl.includes('127.0.0.1')) {
         return envUrl;
       }
-      return 'https://synctube-vslw.onrender.com';
+      return 'https://shizuku-web-pr-2.onrender.com';
     }
 
     if (isLocalhost || import.meta.env.DEV || hostname.endsWith('.onrender.com')) {
@@ -33,7 +33,7 @@ export const getApiUrl = (): string => {
     if (envUrl && !envUrl.includes('localhost') && !envUrl.includes('127.0.0.1')) {
       return envUrl;
     }
-    return 'https://synctube-vslw.onrender.com';
+    return 'https://shizuku-web-pr-2.onrender.com';
   }
-  return envUrl || 'https://synctube-vslw.onrender.com';
+  return envUrl || 'https://shizuku-web-pr-2.onrender.com';
 };

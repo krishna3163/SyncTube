@@ -300,8 +300,8 @@ export const HomePage: React.FC<HomePageProps> = ({ userId, onEnterRoom, onNotif
       });
 
       // If relative URL returned 405 (e.g. Vercel static rewrite), fallback directly to Render backend
-      if (res.status === 405 && apiUrl !== 'https://synctube-vslw.onrender.com') {
-        apiUrl = 'https://synctube-vslw.onrender.com';
+      if (res.status === 405 && apiUrl !== 'https://shizuku-web-pr-2.onrender.com') {
+        apiUrl = 'https://shizuku-web-pr-2.onrender.com';
         res = await fetch(`${apiUrl}/api/rooms`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },

@@ -184,7 +184,7 @@ export const YouTubeSearchModal: React.FC<YouTubeSearchModalProps> = ({
         playlistEndpoints.push(`/api/youtube/playlist?url=${encodeURIComponent(q)}`);
       }
       if (!isLocal) {
-        playlistEndpoints.push(`https://synctube-vslw.onrender.com/api/youtube/playlist?url=${encodeURIComponent(q)}`);
+        playlistEndpoints.push(`https://shizuku-web-pr-2.onrender.com/api/youtube/playlist?url=${encodeURIComponent(q)}`);
       }
 
       for (const pUrl of playlistEndpoints) {
@@ -243,7 +243,7 @@ export const YouTubeSearchModal: React.FC<YouTubeSearchModalProps> = ({
         }
       });
       if (!alreadyHasFallback) {
-        endpointsToTry.push(`https://synctube-vslw.onrender.com/api/youtube/search?q=${encodeURIComponent(q)}`);
+        endpointsToTry.push(`https://shizuku-web-pr-2.onrender.com/api/youtube/search?q=${encodeURIComponent(q)}`);
       }
     }
 
